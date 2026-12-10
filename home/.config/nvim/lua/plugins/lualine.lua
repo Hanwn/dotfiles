@@ -21,10 +21,12 @@ return {
 		local filename = {
 			"filename",
 			file_status = true,
-			path = 0,
+			path = 3,
+			symbols = {},
 		}
 
 		local branch = { "branch", icon = { "", color = { fg = "#A6D4DE" } }, "|" }
+
 		local recording = {
 			function()
 				local register = vim.fn.reg_recording()
@@ -47,7 +49,7 @@ return {
 				lualine_b = { branch },
 				lualine_c = {
 					diff,
-					{ LazyVim.lualine.pretty_path() },
+					filename,
 				},
 				lualine_x = {
 					recording,
