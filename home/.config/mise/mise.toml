@@ -9,3 +9,4 @@ lua = "5.5.1"
 protoc = "36.2"
 bun = "1.4.3"
 yarn = "4.18.1"
+java = {version = "openjdk-21"}

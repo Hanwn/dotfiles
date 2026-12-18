@@ -45,6 +45,6 @@ brew "curl"
 brew "zsh-patina"
 
 # ai tools
-brew "rtk"
+brew "pi-coding-agent"
 cask "codex"
 cask "claude-code"
